@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Titanic Survival Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Titanic Survival Prediction System</h2>
+
+<form method="post">
+    <input name="Pclass" placeholder="Passenger Class (1-3)" required>
+
+    <select name="Sex">
+        <option value="0">Male</option>
+        <option value="1">Female</option>
+    </select>
+
+    <input name="Age" placeholder="Age" required>
+    <input name="Fare" placeholder="Fare" required>
+
+    <select name="Embarked">
+        <option value="0">Southampton</option>
+        <option value="1">Cherbourg</option>
+        <option value="2">Queenstown</option>
+    </select>
+
+    <button type="submit">Predict</button>
+</form>
+
+{% if result %}
+<h3>Prediction Result: {{ result }}</h3>
+{% endif %}
+
+</body>
+</html>
